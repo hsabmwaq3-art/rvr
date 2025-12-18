@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://yourwebsite.com/</loc>
+    <lastmod>2025-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yourwebsite.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourwebsite.com/en/" />
+  </url>
+  
+  <url>
+    <loc>https://yourwebsite.com/#services</loc>
+    <lastmod>2025-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yourwebsite.com/#services" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourwebsite.com/en/#services" />
+  </url>
+  
+  <url>
+    <loc>https://yourwebsite.com/#about</loc>
+    <lastmod>2025-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yourwebsite.com/#about" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourwebsite.com/en/#about" />
+  </url>
+  
+  <url>
+    <loc>https://yourwebsite.com/#contact</loc>
+    <lastmod>2025-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yourwebsite.com/#contact" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourwebsite.com/en/#contact" />
+  </url>
+</urlset>
